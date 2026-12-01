@@ -1,0 +1,5 @@
+- [Home](https://github.com/mrcholer/ludicord/wiki)
+- [Getting Started](https://github.com/mrcholer/ludicord/wiki/Getting-Started)
+- [Troubleshooting](https://github.com/mrcholer/ludicord/wiki/Troubleshooting)
+- [Community](https://github.com/mrcholer/ludicord/wiki/Community)
+- [Full documentation](https://ludicord.extra.codes/docs/)

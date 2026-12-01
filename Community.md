@@ -1,0 +1,5 @@
+- Ask usage questions in [GitHub Discussions](https://github.com/mrcholer/ludicord/discussions).
+- Use the [issue chooser](https://github.com/mrcholer/ludicord/issues/new/choose) for bugs, deployment problems, documentation, and proposals.
+- Join the [Discord community](https://discord.gg/FzvXfvyPVe) for discussion and help.
+- Check [milestones](https://github.com/mrcholer/ludicord/milestones) for planned work.
+- Read [CONTRIBUTING](https://github.com/mrcholer/ludicord/blob/main/CONTRIBUTING.md) before submitting a documentation or example change.
